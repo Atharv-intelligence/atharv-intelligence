@@ -4,13 +4,15 @@ I’m a business analyst working with Python, SQL and dashboards. I build tools 
 
 ## [Who should bowl to Virat Kohli in the middle overs?](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-#a-decision-you-can-check)
 
-I built an [IPL matchup explorer](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-) with Python, pandas, Plotly and Streamlit. The explorer covers 636 IPL matches. Choose a batter, a phase of play and two bowlers to compare scoring rates and dismissals.
+**[Download the IPL Matchup Lab](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-/raw/refs/heads/main/docs/ipl-matchups.zip)** · Unzip it and open `ipl-matchups.html` in your browser. It runs offline.
+
+I built the [explorer](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-) in Python and Streamlit using 636 IPL matches from 2008–2017. Pick a batter and a phase, shortlist the bowlers you have available and see whether removing one match changes the comparison.
 
 [![Kohli scored at 101.37 against Jadeja and 140.74 against Mishra in the middle overs.](https://raw.githubusercontent.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-/main/docs/kohli-middle-overs.svg)](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-)
 
 In overs 7–15, Kohli scored **39.37 fewer runs per 100 balls against Jadeja** than against Mishra in this sample. I’d review Jadeja’s spells first if the aim is to slow scoring. With just three dismissals between them, I’d want more evidence before choosing a wicket-taker.
 
-[Run the explorer](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-#try-it-locally) · [Check the calculations](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-/blob/main/tests/test_explorer.py) · [Follow development](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-/commits/main/)
+[Reproduce the numbers in SQL](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-/blob/main/docs/sql.md) · [See how the models did on 2017 matches](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-/blob/main/docs/evaluation.md) · [Check the tests](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-/tree/main/tests) · [Run with Streamlit](https://github.com/Atharv-intelligence/-IPL-Strategy-Intelligence-Engine-Prototype-v2-#run-the-streamlit-app)
 
 ## More analytics work
 
